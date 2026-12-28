@@ -1,33 +1,35 @@
-Bank Loan Approval Prediction
+# Bank Loan Approval Prediction
 
-Project Overview
+## About the Project
+This project uses Machine Learning to predict bank loan approval based on applicant information. It demonstrates a basic machine learning workflow, from data preprocessing to model evaluation and prediction.
 
-This project uses Machine Learning to predict whether a bank loan application is likely to be approved based on applicant information.
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Google Colab
 
-Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-GoogleColab
-Machine Learning Algorithm
-Random Forest Classifier
-Project Workflow
-Data Collection
-Data Cleaning and Preprocessing
-Exploratory Data Analysis
-Feature Preparation
-Model Training
-Model Evaluation
-Loan Approval Prediction
-Tools
+## Algorithm
+- Random Forest Classifier
 
-Google Colab and Python.
+## Project Workflow
+1. Data Collection
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis
+4. Feature Preparation
+5. Model Training
+6. Model Evaluation
+7. Loan Approval Prediction
 
-Project Outcome
-Built a machine learning classification model to predict loan approval based on applicant data.
+## Tools
+- Google Colab
+- Python
 
-Author
+## Project Objective
+To build a classification model that predicts loan approval based on applicant details.
+
+## Author
 Ravada Naga Gowthami
